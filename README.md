@@ -4,15 +4,6 @@ A reproducible Python workflow that predicts the compressive strength of structu
 design and curing age, leveraging domain-driven feature engineering, a leakage-free scikit-learn pipeline,
 and a rigorous cross-validation protocol.
 
-> **Bottom line up front:** The selected Gradient Boosting model predicts
-> holdout compressive strength with RMSE = 4.36 MPa and
-> R² = 0.936. It outperforms the linear regression baseline
-> (RMSE = 6.83 MPa, R² = 0.816).
->
-> Water-to-binder ratio and curing age are among the most
-> influential predictive features, consistent with established
-> concrete hydration and water-to-binder relationships.
-
 > **Bottom Line Up Front:**
 >
 > **Finding:** The Gradient Boosting model predicts concrete compressive strength with a holdout MAE of 2.99 MPa, RMSE of 4.36 MPa, and R² of 0.936.
