@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data cache and serialized models (re-created by the scripts)
+data/raw/
+models/
+
+# OS / editor
+.DS_Store
+.vscode/

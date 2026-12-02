@@ -1,0 +1,20 @@
+{
+  "best_model": "Gradient Boosting",
+  "holdout": {
+    "rmse": 4.3559171671450585,
+    "mae": 2.992251343805194,
+    "r2": 0.9363981517248868
+  },
+  "n_train": 804,
+  "n_test": 201,
+  "n_duplicates_dropped": 25,
+  "random_state": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "versions": {
+    "python": "3.9.6",
+    "scikit-learn": "1.6.1",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3"
+  }
+}
