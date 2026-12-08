@@ -130,8 +130,8 @@ After removing 25 exact duplicate observations, 1,005 records remain. An 80/20 r
 
 ### Limitations
 
-* **Optimistic split.** The same mixture design often appears at several curing ages. A random row-wise split can place sibling
-  specimens on both sides, and therefore the holdout score is optimistic for predicting *new* mixes. A future grouped split by mixture would
+* The same mixture design often appears at several curing ages. A random row-wise split can place sibling
+  specimens on both sides, and therefore the holdout score is optimistic for predicting new mixes. A future grouped split by mixture would
   be a more comprehensive test.
 * No hyperparameter tuning; nested cross-validation would quantify tuning gains.
 * Single published laboratory study: results do not extend to field concrete, other cement types, or exposure conditions. Deployment would require re-calibration against field-grade aggregate sources and ambient curing parameters.
@@ -177,5 +177,4 @@ concrete-strength-ml/
 ## 7. Reference
 
 Yeh, I-C. (1998). *Modeling of strength of high-performance concrete using artificial neural networks.*
-Cement and Concrete Research, 28(12), 1797-1808. Dataset: UCI Machine Learning Repository, id 165 (check the dataset page
-for current license terms). Abrams, D. A. (1918). *Design of Concrete Mixtures*, Structural Materials Research Laboratory, Lewis Institute.
+Cement and Concrete Research, 28(12), 1797-1808. Dataset: UCI Machine Learning Repository, id 165. Abrams, D. A. (1918). *Design of Concrete Mixtures*, Structural Materials Research Laboratory, Lewis Institute.
